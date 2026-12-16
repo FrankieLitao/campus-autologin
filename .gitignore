@@ -1,0 +1,20 @@
+# 本机配置与日志（绝不提交）
+config.ini
+*.log
+*.bak
+*.tmp
+*.saving.tmp
+*.saving.bak
+
+# 运行时目录 / Python 缓存
+python/
+__pycache__/
+*.pyc
+*.pyo
+
+# 本机构建产物（可用 launcher/build.cmd 重新编译；免安装包见 GitHub Release）
+campus.exe
+CampusAuth.exe
+
+# 校验和由打包脚本在发行包内生成
+SHA256SUMS.txt
