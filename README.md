@@ -2,7 +2,7 @@
 
 一个面向 Windows 的校园网 Portal 自动认证工具：毛玻璃图形界面、可视化账号设置、托盘常驻、掉线自动重连，日常使用下载免安装包即可。核心认证逻辑**只用 Python 标准库**，不依赖第三方库。
 
-> 免安装发行包见 GitHub 的 **Releases**：解压后双击 `CampusAuth.exe`，在「设置」里填好账号密码即可。
+> 免安装发行包见 GitHub 的 [Releases](https://github.com/FrankieLitao/campus-autologin/releases/latest)：解压后双击 `CampusAuth.exe`，在「设置」里填好账号密码即可。
 
 不是那种 `requests.post(url, {...})` 把参数写死的脚本——校园网认证系统太多家，
 写死一家换个学校就废。这个工具会**自己去探测**你的门户长什么样、是哪家厂商，
